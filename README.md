@@ -13,7 +13,6 @@ Dataset mencakup tiga mata pelajaran, yaitu Matematika, Fisika, dan Bahasa Inggr
 Dataset terdiri dari enam file CSV:
 
 | File | Keterangan |
-|---|---|
 | students.csv | Data siswa |
 | interactions.csv | Riwayat interaksi siswa |
 | questions.csv | Data soal |
@@ -38,7 +37,6 @@ Graf heterogen dibangun menggunakan empat jenis node:
 Relasi yang digunakan:
 
 | Relasi | Keterangan |
-|---|---|
 | takes | Student – Interaction |
 | solves | Interaction – Question |
 | involves | Interaction – Concept |
