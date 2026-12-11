@@ -1,6 +1,6 @@
 # Analisis Ketepatan Jawaban Siswa Menggunakan Heterogeneous Graph Neural Network Berdasarkan Riwayat Interaksi dan Relasi Konsep 
 
-# Analisis Ketepatan Jawaban Siswa Menggunakan HGNN-HGAT
+# Analisis Ketepatan Jawaban Siswa Menggunakan Model HGNN dengan Arsitektur HGAT
 
 Proyek ini bertujuan memprediksi ketepatan jawaban siswa pada interaksi berikutnya dengan memanfaatkan riwayat interaksi dan relasi konsep pembelajaran. Permasalahan yang digunakan adalah Node Prediction dengan model Heterogeneous Graph Neural Network (HGNN) berarsitektur Heterogeneous Graph Attention Network (HGAT).
 
