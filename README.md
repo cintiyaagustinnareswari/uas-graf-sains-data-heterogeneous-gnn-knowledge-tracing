@@ -1,7 +1,5 @@
 # Analisis Ketepatan Jawaban Siswa Menggunakan Heterogeneous Graph Neural Network Berdasarkan Riwayat Interaksi dan Relasi Konsep 
 
-# Analisis Ketepatan Jawaban Siswa Menggunakan HGNN-HGAT
-
 Proyek ini bertujuan memprediksi ketepatan jawaban siswa pada interaksi berikutnya dengan memanfaatkan riwayat interaksi dan relasi konsep pembelajaran. Permasalahan yang digunakan adalah Node Prediction dengan model Heterogeneous Graph Neural Network (HGNN) berarsitektur Heterogeneous Graph Attention Network (HGAT).
 
 ## Dataset
@@ -114,8 +112,7 @@ Hasil tersebut diperoleh dari konfigurasi awal model dengan threshold 0,5. Nilai
 Beberapa percobaan lanjutan yang direncanakan:
 - Menguji model tanpa penggunaan `pos_weight`.
 - Melakukan threshold tuning berdasarkan data validation.
-- Mencoba penambahan jumlah layer HGAT.
-- Melakukan hyperparameter tuning.
+- Melakukan hyperparameter tuning terhadap beberapa pengaturan model.
 - Mencoba beberapa variasi model untuk melihat kemungkinan konfigurasi dengan hasil yang lebih baik.
 
 ## Referensi Dataset
