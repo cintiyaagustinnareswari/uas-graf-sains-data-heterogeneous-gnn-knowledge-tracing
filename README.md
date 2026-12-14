@@ -76,7 +76,7 @@ Konfigurasi model final:
 | Channels per Head | 16 |
 | Agregasi | Mean |
 | Dropout | 0,1 |
-| Classifier | 64 → 32 → 1 |
+| Classifier | 64 - 32 - 1 |
 | Optimizer | Adam |
 | Loss Function | BCEWithLogitsLoss |
 | Learning Rate | 0,001 |
