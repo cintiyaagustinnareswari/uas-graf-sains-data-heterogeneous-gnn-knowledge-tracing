@@ -1,6 +1,6 @@
 # Analisis Ketepatan Jawaban Siswa Menggunakan Heterogeneous Graph Neural Network Berdasarkan Riwayat Interaksi dan Relasi Konsep
 
-Proyek ini bertujuan memprediksi ketepatan jawaban siswa pada interaksi berikutnya dengan memanfaatkan riwayat interaksi dan relasi konsep pembelajaran. Permasalahan graf yang digunakan adalah **Node Prediction** dengan model **Heterogeneous Graph Neural Network (HGNN)** berarsitektur **Heterogeneous Graph Attention Network (HGAT)**.
+Proyek ini bertujuan memprediksi ketepatan jawaban siswa pada interaksi berikutnya dengan memanfaatkan riwayat interaksi dan relasi konsep pembelajaran. Permasalahan graf yang digunakan adalah Node Prediction dengan model Heterogeneous Graph Neural Network (HGNN) berarsitektur Heterogeneous Graph Attention Network (HGAT).
 
 ## Dataset
 
@@ -47,22 +47,22 @@ Relasi utama yang digunakan:
 
 | **Relasi** | **Keterangan** |
 |---|---|
-| takes | Student – Interaction |
-| solves | Interaction – Question |
-| involves | Interaction – Concept |
-| maps_to | Question – Concept |
+| takes | Student - Interaction |
+| solves | Interaction - Question |
+| involves | Interaction - Concept |
+| maps_to | Question - Concept |
 | cc_co | Hubungan co-occurrence antarkonsep |
 | cc_pre | Hubungan prasyarat antarkonsep |
 
-Relasi tertentu dilengkapi dengan *reverse edges* untuk merepresentasikan hubungan arah balik. Secara keseluruhan, graf menggunakan 11 jenis relasi berarah.
+Relasi tertentu dilengkapi dengan reverse edges untuk merepresentasikan hubungan arah balik. Secara keseluruhan, graf menggunakan 11 jenis relasi berarah.
 
-Untuk proses prediksi, dibentuk *temporal ego-subgraph* pada setiap interaksi target dengan mengambil riwayat berdasarkan pengaturan Recent-K, yaitu 10 interaksi siswa, 8 interaksi soal, dan 5 interaksi konsep.
+Untuk proses prediksi, dibentuk temporal ego-subgraph pada setiap interaksi target dengan mengambil riwayat berdasarkan pengaturan Recent-K, yaitu 10 interaksi siswa, 8 interaksi soal, dan 5 interaksi konsep.
 
-Fitur pascajawaban pada interaksi target di-mask agar informasi jawaban yang sedang diprediksi tidak digunakan sebagai masukan model. Label `correct` disimpan secara terpisah sebagai target prediksi.
+Fitur pascajawaban pada interaksi target di-mask agar informasi jawaban yang sedang diprediksi tidak digunakan sebagai masukan model. Label correct disimpan secara terpisah sebagai target prediksi.
 
 ## Model
 
-Model yang digunakan adalah HGNN dengan arsitektur HGAT, yang diimplementasikan menggunakan `HeteroConv` dan `GATConv` dari PyTorch Geometric.
+Model yang digunakan adalah HGNN dengan arsitektur HGAT, yang diimplementasikan menggunakan HeteroConv dan GATConv dari PyTorch Geometric.
 
 HGAT mempelajari hubungan antarjenis node dan relasi dalam graf melalui mekanisme attention. Representasi node Interaction pada interaksi target kemudian digunakan oleh lapisan klasifikasi MLP untuk menghasilkan probabilitas jawaban benar atau salah.
 
@@ -86,7 +86,7 @@ Konfigurasi model final:
 | Early Stopping Patience | 2 |
 | Gradient Clipping | 1,0 |
 
-Pelatihan final menggunakan `BCEWithLogitsLoss()` tanpa pembobotan kelas (`pos_weight`). Checkpoint terbaik diperoleh pada epoch ke-2 dengan validation loss sebesar 0,653590. Proses training berhenti pada epoch ke-4 melalui mekanisme early stopping.
+Pelatihan final menggunakan BCEWithLogitsLoss() tanpa pembobotan kelas (pos_weight). Checkpoint terbaik diperoleh pada epoch ke-2 dengan validation loss sebesar 0,653590. Proses training berhenti pada epoch ke-4 melalui mekanisme early stopping.
 
 ## Hasil Pengujian
 
@@ -140,3 +140,4 @@ Teknologi dan library yang digunakan dalam proyek ini meliputi:
 Weyoung OpenLab. *Multi-Subject Student Knowledge Tracing Dataset*. Kaggle.
 
 https://www.kaggle.com/datasets/weyoungopenlab/multi-subject-student-knowledge-tracing
+](https://github.com/cintiyaagustinnareswari/uas-graf-sains-data-heterogeneous-gnn-knowledge-tracing.git)
